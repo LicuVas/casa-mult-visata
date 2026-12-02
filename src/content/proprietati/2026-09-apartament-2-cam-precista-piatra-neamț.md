@@ -2,7 +2,7 @@
 title: Apartament 2 cam, et 4/4, Precista, Piatra Neamț
 status: Vânzare
 propertyType: Apartament
-price: 49500
+price: 0
 currency: EUR
 pricePerUnit: ''
 localitate: Neamț › Piatra-Neamț › Precista
