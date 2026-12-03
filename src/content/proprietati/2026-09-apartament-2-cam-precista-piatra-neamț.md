@@ -2,7 +2,7 @@
 title: Apartament 2 cam, et 4/4, Precista, Piatra Neamț
 status: Vânzare
 propertyType: Apartament
-price: 0
+price: 64800
 currency: EUR
 pricePerUnit: ''
 localitate: Neamț › Piatra-Neamț › Precista
@@ -27,18 +27,10 @@ coords: '{"type":"Point","coordinates":[26.371,46.929]}'
 videoUrl: ''
 virtualTourUrl: ''
 floorPlan: ''
-featuredImage: /images/20260911_095213.webp
-gallery:
-  - /images/20260911_095221.webp
-  - /images/20260911_095238.webp
-  - /images/20260911_095244.webp
-  - /images/20260911_095258.webp
-  - /images/20260911_095304.webp
-  - /images/20260911_095358.webp
-  - /images/20260911_095405.webp
+featuredImage: ''
 tech_separator: separator
 energyClass: ''
-intabulat: false
+intabulat: true
 cadastralNumber: ''
 compartimentare: ''
 floorsTotal: 4
@@ -49,7 +41,7 @@ balconies: 1
 balconySurface: 4
 condition: Renovat recent
 surfaceUtila: 53
-surfaceConstruita: 62
+surfaceConstruita: 65
 availableFrom: ''
 buildingType: Bloc
 structureType: ''
@@ -59,4 +51,4 @@ privateOwnerContact: Daniel verisor daniel
 privateNotes: ''
 ---
 
-Comision 0% cumpărător.                                                                               Se vinde apartament cu 2 camere,în suprafață utilă de 53,92 mp. situat la etajul 4,zona biserica nouă Precista, Piatra Neamț. Proprietatea vă oferă spre folosință 2 dormitoare, 2 holuri,dining, bucătărie,baie și balcon.Locația este renovată ( pereți dați cu var, turnată șapă), instalație încalzire, calorifere, termopane, ușă metalică  nouă. Pentru mai multe detalii contactati-ne telefonic 0747 814 263
+Comision 0% cumpărător.                                                                               Se vinde apartament cu 2 camere,în suprafață de 64,70 mp. situat la etajul 4,zona biserica nouă Precista, Piatra Neamț. Proprietatea vă oferă spre folosință 2 dormitoare, 2 holuri,dining, bucătărie,baie și balcon.Locația este renovată (turnată șapă), instalație încalzire, calorifere, termopane, ușă metalică  nouă,etc. Pentru mai multe detalii contactati-ne telefonic 0747 814 263
