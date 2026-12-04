@@ -2,7 +2,7 @@
 title: Casă nouă la cheie, 120 mp + 500 mp teren — Dumbrava Roșie. Neamt
 status: Vânzare
 propertyType: Casă
-price: 143000
+price: 139000
 currency: EUR
 pricePerUnit: ''
 localitate: Neamț › Dumbrava Roșie › Dumbrava Roșie
