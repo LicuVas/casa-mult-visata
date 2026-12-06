@@ -27,7 +27,17 @@ coords: '{"type":"Point","coordinates":[26.371,46.929]}'
 videoUrl: ''
 virtualTourUrl: ''
 floorPlan: ''
-featuredImage: ''
+featuredImage: /images/20261204_134613.webp
+gallery:
+  - /images/20261204_134626.webp
+  - /images/20261204_134843.webp
+  - /images/20261204_134858.webp
+  - /images/20261204_134912.webp
+  - /images/20261204_134743.webp
+  - /images/20261204_134750.webp
+  - /images/20261204_134803.webp
+  - /images/20261204_134809.webp
+  - /images/20261204_134934.webp
 tech_separator: separator
 energyClass: ''
 intabulat: true
