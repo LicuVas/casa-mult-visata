@@ -11,7 +11,7 @@ street: ''
 reper: ''
 rooms: 2
 bathrooms: 2
-surface: 226
+surface: 192
 landSurface: 1286
 floor: ''
 yearBuilt: null
@@ -63,14 +63,14 @@ intabulat: true
 cadastralNumber: ''
 compartimentare: Decomandat
 floorsTotal: 1
-heatingType: Centrală proprie pe gaz
+heatingType: Centrală proprie pe lemne/peleți
 orientation: ''
 parking: Garaj
-balconies: null
+balconies: 1
 balconySurface: null
 condition: Bună stare
-surfaceUtila: null
-surfaceConstruita: null
+surfaceUtila: 160
+surfaceConstruita: 192
 availableFrom: ''
 buildingType: Vilă
 structureType: Cărămidă
@@ -81,7 +81,7 @@ privateNotes: ''
 location: Dumbrava Roșie, jud. Neamț
 ---
 
-Comision 0% cumpărător.                                                                                              **Casă P+M din cărămidă** în suprafață de 226 mp și teren aferent 1286 mp, situată în Dumbrava Roșie, jud. Neamț.
+Comision 0% cumpărător.                                                                                              **Casă P+M din cărămidă** în suprafață de 192 mp și teren aferent 1286 mp, situată în Dumbrava Roșie, jud. Neamț.
 
 **Parter:** living generos, bucătărie, baie, camera centralei, spațiu de depozitare și beci.
 
